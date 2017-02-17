@@ -1,6 +1,10 @@
 Welcome to the wordpress-develop-svn wiki!
 
-I created this repository in February 2017 when several of the official or semi-official mirrors ([develop.git](https://wordpress.org/download/source/), [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop), [aaronjorbin/develop.wordpress](https://github.com/aaronjorbin/develop.wordpress) for example) were broken for a while.  Here are the steps I used to initialize it:
+I created this repository in February 2017 when several of the official or semi-official git mirrors ([develop.git](https://wordpress.org/download/source/), [WordPress/wordpress-develop](https://github.com/WordPress/wordpress-develop), [aaronjorbin/develop.wordpress](https://github.com/aaronjorbin/develop.wordpress) for example) were temporarily broken.  The official git repos are usually up to date with https://core.trac.wordpress.org/log/ in which case you should look at one of them instead.
+
+### OK but what is this anyway
+
+Here are the steps I used to initialize it:
 
 ```sh
 git svn clone https://develop.svn.wordpress.org/trunk/ wordpress-develop-svn # this takes a couple of hours
