@@ -29,11 +29,14 @@ set -e # exit on error
 		exit 1
 	fi
 
-	cd /path/to/wordpress-develop-svn/
+	cd /home/james/code/wordpress-develop-svn/
 
 	git svn rebase > /dev/null
 	git push origin master --quiet
-) 9> /path/to/update-wordpress-develop-svn.lock
+
+	# This updates the description of this repository
+	node /home/james/code/wp-mirror-status/bin/wp-mirror-status.js
+) 9> /tmp/update-wordpress-develop-svn.lock
 ```
 
 This is pretty close to the bare minimum that is at all useful for development.  Possible future enhancements:
